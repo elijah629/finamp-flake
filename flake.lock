@@ -3,11 +3,11 @@
     "finamp-src": {
       "flake": false,
       "locked": {
-        "lastModified": 1796243271,
-        "narHash": "sha256-csVAAjc7ftJYG0lX+FLBeoT+v6ecVZr80EgtcDsj15U=",
+        "lastModified": 1796503463,
+        "narHash": "sha256-dOUcEgFK4JUt25zke0iRyAhoNFQ4Zs1FjdzOl7cjE/k=",
         "owner": "UnicornsOnLSD",
         "repo": "finamp",
-        "rev": "19b46efe390048f3ef63207d2974e0d79ce8aa3a",
+        "rev": "c5038f6d66ac679bf84bec8df13b3a78de660fc7",
         "type": "github"
       },
       "original": {
